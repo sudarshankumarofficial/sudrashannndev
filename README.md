@@ -1,5 +1,5 @@
 # Hi, I'm Sudrashan Kumar
-Computer Science Student | Aspiring Software Engineer
+Computer Science Student | Aspiring Software Engineer 
 
 **About Me:**
 
@@ -47,5 +47,5 @@ Strengthen system design and backend development skills
 
 **Connect With Me**
 
-LinkedIn: linkedin.com/in/sudrashan-kumar-205965357
-Email: sudrashannn@gmail.com
+LinkedIn: www.linkedin.com/in/sudarshankumarofficial
+Email: sudarshankumarofficial29@gmail.com
